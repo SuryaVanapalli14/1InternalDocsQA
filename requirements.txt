@@ -1,0 +1,6 @@
+streamlit==1.37.1
+google-generativeai==0.7.2
+numpy<1.25
+pypdf==4.2.0
+python-dotenv==1.0.1
+slack-bolt==1.21.3
